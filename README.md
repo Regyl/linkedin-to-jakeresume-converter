@@ -43,3 +43,10 @@ TEMPLATE=data/templates/regyl_template.tex
 Set `COMPILE=true` in `.env`, then run `python main.py`.
 [Executable file for Windows can be obtained here](https://miktex.org/download)  
 Compilation uses `pdflatex` when it is on `PATH`, or `xelatex`.
+
+On Debian and Ubuntu, install the TeX Live packages used by the bundled
+templates, including T2A font encoding for Cyrillic:
+
+```bash
+sudo apt-get install texlive-latex-base texlive-latex-extra texlive-fonts-recommended texlive-lang-cyrillic
+```
